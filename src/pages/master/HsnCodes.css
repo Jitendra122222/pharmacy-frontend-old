@@ -1,0 +1,88 @@
+/* HSN Codes Page - Matching Style with Other Master Pages */
+.hsn-codes-container {
+    padding: 24px;
+    background: #f5f5f5;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.hsn-codes-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+    overflow: hidden;
+    width: 100%;
+    padding: 0;
+}
+
+.hsn-codes-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0;
+    padding: 20px 24px;
+    background: white;
+    border-bottom: 1px solid #f3f4f6;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.hsn-codes-header h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.header-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.search-input {
+    border-radius: 6px;
+}
+
+.hsn-codes-table {
+    background: white;
+}
+
+.hsn-codes-table .ant-table-thead>tr>th {
+    background: #f9fafb;
+    color: #374151;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 12px 16px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.hsn-codes-table .ant-table-tbody>tr:hover {
+    background: #f9fafb;
+}
+
+.hsn-codes-table .ant-table-tbody>tr>td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #f3f4f6;
+    color: #1f2937;
+    font-size: 14px;
+}
+
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.status-badge.active {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.status-badge.inactive {
+    background: #fee2e2;
+    color: #991b1b;
+}

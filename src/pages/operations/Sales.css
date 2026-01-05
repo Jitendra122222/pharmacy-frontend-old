@@ -1,0 +1,66 @@
+.sales-container {
+    padding: 24px;
+    background: #f5f7fa;
+    min-height: 100vh;
+}
+
+.sales-header {
+    margin-bottom: 24px;
+    padding: 20px 24px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.header-title h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.header-title p {
+    margin: 4px 0 0 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.stat-card {
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.sales-card {
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.table-actions {
+    margin-bottom: 16px;
+}
+
+.sales-table .ant-table {
+    border-radius: 8px;
+}
+
+.sales-table .ant-table-thead>tr>th {
+    background: #f8fafc;
+    color: #475569;
+    font-weight: 600;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.sales-table .ant-table-tbody>tr:hover {
+    background: #f8fafc;
+    cursor: pointer;
+}
+
+.ant-statistic-title {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.ant-statistic-content-value {
+    font-size: 24px;
+    font-weight: 600;
+}

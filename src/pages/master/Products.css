@@ -1,0 +1,49 @@
+.products-page {
+    padding: 24px;
+    background: #f8f9fa;
+    min-height: 100vh;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    padding: 24px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.page-title {
+    margin: 0 !important;
+    color: #1e293b;
+    font-weight: 700;
+}
+
+.ant-table-wrapper {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.ant-table-thead>tr>th {
+    background: #f8fafc;
+    color: #475569;
+    font-weight: 600;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.ant-table-tbody>tr:hover {
+    background: #f8fafc;
+}
+
+.ant-modal .ant-form-item {
+    margin-bottom: 16px;
+}
+
+.ant-modal .ant-form-item-label>label {
+    font-weight: 600;
+    color: #334155;
+}

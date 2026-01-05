@@ -1,0 +1,59 @@
+/* Settings - Clean Minimal Design */
+.settings-page {
+    padding: 24px;
+    background: #f5f5f5;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.settings-page .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.settings-page h1 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.settings-page .ant-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+    margin-bottom: 24px;
+}
+
+.settings-page .ant-card-head {
+    border-bottom: 1px solid #e5e7eb;
+    background: white;
+}
+
+.settings-page .ant-card-head-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.settings-page .ant-btn-primary {
+    background: #1f2937;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.settings-page .ant-btn-primary:hover {
+    background: #374151 !important;
+}
+
+@media (max-width: 768px) {
+    .settings-page {
+        padding: 16px;
+    }
+}

@@ -1,0 +1,108 @@
+.drugs-page {
+    padding: 24px;
+    background: #f5f5f5;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.drugs-page .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0;
+    padding: 20px 24px;
+    background: white;
+    gap: 16px;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.drugs-page .page-title {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.drugs-page .ant-table-wrapper {
+    background: white;
+    border-radius: 0;
+    box-shadow: none;
+    border: none;
+    border-bottom: 1px solid #e5e7eb;
+    overflow: hidden;
+    width: 100%;
+    margin-top: 0;
+}
+
+.drugs-page .ant-table {
+    background: white;
+    border: none;
+}
+
+.drugs-page .ant-table-thead>tr>th {
+    background: #f9fafb;
+    color: #374151;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e7eb;
+    white-space: nowrap;
+    padding: 12px 16px;
+    font-size: 13px;
+}
+
+.drugs-page .ant-table-tbody>tr {
+    transition: background 0.2s ease;
+}
+
+.drugs-page .ant-table-tbody>tr:hover {
+    background: #f9fafb;
+}
+
+.drugs-page .ant-table-tbody>tr>td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #f3f4f6;
+    color: #1f2937;
+    font-size: 14px;
+}
+
+.drugs-page .ant-modal .ant-modal-header {
+    background: #f9fafb;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.drugs-page .ant-modal .ant-modal-title {
+    color: #1f2937;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.drugs-page .ant-form-item-label>label {
+    font-weight: 500;
+    color: #374151;
+}
+
+.drugs-page .ant-btn-primary {
+    background: #1f2937;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.drugs-page .ant-btn-primary:hover {
+    background: #374151 !important;
+}
+
+@media (max-width: 768px) {
+    .drugs-page {
+        padding: 16px;
+    }
+
+    .drugs-page .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .drugs-page .page-title {
+        font-size: 28px;
+    }
+}
